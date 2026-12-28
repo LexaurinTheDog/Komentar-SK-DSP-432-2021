@@ -42,6 +42,11 @@ Lehota je hmotnoprávnej povahy v tom zmysle, že jej uplynutie bráni prejednan
 
 Príklad: Predseda súdu sa 1. júna 2026 dozvie, že sudca v roku 2022 zavinene spôsobil prieťahy v konaní. Návrh môže podať do 1. júna 2027, pretože päťročná objektívna lehota ešte neuplynula.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [31D/6/2023](https://obcan.justice.sk/content/public/item/204231dd-2445-448b-9659-3e8aa47e06ff) — 26. 9. 2023, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-6-2023.md)
+  > „K námietke, že k časti skutku uvedenému pod bodom 1 uplynula trojročná lehota na podanie disciplinárneho návrhu podľa § 14 DSP disciplinárny senát v súlade s doterajšou judikatúrou uvádza, že disciplinárne previnenie spočívajúce v nekonaní je trvácim. Vyvoláva sa ním a udržia protiprávny stav (§ 122 ods. 12 Trestného zákona). Objektívna lehota na podanie disciplinárneho návrhu tak začína plynúť až nasledujúci deň po ukončení tohto stavu.“
+
 #### Návrhová legitimácia
 
 ### § 15
@@ -125,6 +130,11 @@ Ustanovenie upravuje **návrhovú legitimáciu proti súdnemu exekútorovi**. Op
 Kombinácia štátnych a stavovských navrhovateľov zodpovedá dvojakej povahe postavenia súdneho exekútora: je štátom povereným a štátom kontrolovaným vykonávateľom exekúcií, ktorý je zároveň členom profesijnej samosprávy. Disciplinárne previnenia a opatrenia exekútora upravuje Exekučný poriadok (poznámka [1] k § 2), ktorého príslušné ustanovenia novelizoval Čl. IV tohto zákona.
 
 Pri písmene b) treba skúmať vzťah medzi previnením a exekúciou, na ktorú predseda súdu vydal poverenie; predseda iného okresného súdu, ktorý poverenie nevydal, legitimáciu podľa tohto písmena nemá. Návrhy podané rôznymi navrhovateľmi pre ten istý skutok sa spájajú do spoločného konania (§ 13 ods. 3).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1SKomp/11/2021](https://www.nssud.sk/rozhodovacia-cinnost/) — 21. 4. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1SKomp-11-2021.md)
+  > „Kontrolu výkonu exekučnej činnosti najmä na úseku dodržiavania právnych predpisov pri výkone exekučnej činnosti vykonáva aj Slovenská komora exekútorov, ako samosprávna stavovská organizácia združujúca všetkých súdnych exekútorov. Navyše, v zmysle § 17 písm. c/ a d/ zákona č. 432/2021 Z. z. … Prezident Slovenskej komory exekútorov a predseda jej kontrolnej komisie disponujú legitimáciou na podanie disciplinárneho návrhu proti tomu súdnemu exekútorovi, ktorý sa na základe výsledkov kontrolnej činnosti, dopustil porušenia zákonných povinností pri výkone exekučnej činnosti.“
 
 ### § 18
 
@@ -270,6 +280,11 @@ Odsek 2 určuje, kto o námietke rozhoduje: **trojčlenný senát najvyššieho 
 
 Príklad: Na ústnom pojednávaní disciplinárne obvinený sudca zistí, že prísediaci bol v minulosti protistranou v spore, ktorý sudca rozhodoval. Námietku musí uplatniť do siedmich dní od tohto zistenia; o nej rozhodne náhodne určený trojčlenný senát.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [31Dz/18/2022](https://obcan.justice.sk/content/public/item/b52b196e-43c5-495e-9aac-c516de0706db) — 22. 9. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-31Dz-18-2022.md)
+  > „Vo svojich doterajších rozhodnutiach Najvyšší správny súd poukázal na to, že vylúčenie sudcu je výnimkou z ústavnej zásady, podľa ktorej nikto nemôže byť odňatý svojmu zákonnému sudcovi.“
+
 ### § 25 — Predbežné šetrenie
 
 **Znenie predpisu:**
@@ -316,6 +331,11 @@ Odsek 2 chráni záujem disciplinárne obvineného na **očistení**: ak dôvod 
 
 Príklad: Počas ústneho pojednávania sa ukáže, že návrh bol podaný po uplynutí jednoročnej subjektívnej lehoty. Disciplinárne obvinený sudca, ktorý chce byť oslobodený, môže do troch dní vyhlásiť, že trvá na prejednaní veci.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [42Do/1/2025](https://obcan.justice.sk/content/public/item/56f5604e-7b8e-48cd-8bbe-9e795bfe444e) — 28. 4. 2026, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-42Do-1-2025.md)
+  > „Hoci tento súd už rozhodol, že odvolanie nie je prípustné proti uzneseniu o zastavení disciplinárneho konania (napr. uznesenie sp. zn. 31D/7/2023 zo dňa 06.09.2024), toto platí len pre uznesenia podľa § 26 ods. 1 DSP, keďže sa nejedná o „disciplinárne rozhodnutie“ a DSP pripúšťa odvolanie len voči disciplinárnym rozhodnutiam (§ 37 ods. 1 DSP). Pokiaľ však disciplinárne obvinený v zmysle § 26 ods. 2 DSP vyhlási, že trvá na prejednaní veci, disciplinárny senát pokračuje v disciplinárnom konaní, ktorého výsledkom je disciplinárne rozhodnutie s možnosťou vyslovenia viny.“
+
 ### § 27 — Prerušenie disciplinárneho konania
 
 **Znenie predpisu:**
@@ -341,6 +361,14 @@ Odsek 4 rieši **pokračovanie po prerušení**. Ak senát má za to, že postih
 Odsek 5 stanovuje, že **prerušenie výkonu funkcie** sudcu, prokurátora alebo exekútora, prerušenie výkonu notárskeho úradu ani dočasné pridelenie prokurátora nebráni začatiu a pokračovaniu disciplinárneho konania. Nejde o zánik funkcie podľa § 26 ods. 1 písm. d); funkcia trvá a disciplinárna zodpovednosť sa môže uplatniť.
 
 Príklad: V disciplinárnom konaní proti exekútorovi pre neoprávnené nakladanie s vymoženými prostriedkami senát zistí znaky trestného činu. Konanie preruší a vec postúpi orgánom činným v trestnom konaní; ak súd uloží len peňažný trest, senát môže pokračovať a uložiť opatrenie inej povahy, ktoré stavovský predpis pozná.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [33D/8/2024](https://obcan.justice.sk/content/public/item/4195926f-d617-4114-a9d4-f52e96c01a44) — 5. 3. 2025, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-33D-8-2024.md)
+  > „Súd zároveň zistil, že disciplinárne obvinená ako súdna exekútorka má … pozastavený výkon funkcie súdnej exekútorky, ktorá skutočnosť však podľa § 27 ods. 6 zákona č. 432/2021 Z. z. … nie je prekážkou začatia, resp. pokračovania v disciplinárnom konaní“
+  >
+  > „Vzhľadom na uvedené potom neboli identifikované žiadne procesné prekážky, ktoré by bránili meritórnemu konaniu a rozhodnutiu súdu vo veci.“
+  *Poznámka:* Rozhodnutie cituje pravidlo ako § 27 ods. 6; v aktuálnom znení ho obsahuje § 27 ods. 5.
 
 ### § 28 — Nariadenie ústneho pojednávania
 
@@ -397,6 +425,13 @@ Odsek 4 zakotvuje **právo disciplinárne obvineného odoprieť výpoveď** – 
 Odsek 7 ustanovuje **verejnosť** ústneho pojednávania. Zákon výnimky nestanovuje; prípadné vylúčenie verejnosti by bolo možné len primeraným použitím Trestného poriadku, ak to povaha veci nevylučuje (napr. pri ochrane utajovaných skutočností). Verejnosť konania je dôležitou zárukou transparentnosti disciplinárneho súdnictva; rozhodnutie sa vyhlasuje vždy verejne (§ 35 ods. 1).
 
 Príklad: Disciplinárne obvinený prokurátor sa na pojednávanie nedostaví a pošle ospravedlnenie bez lekárskeho potvrdenia, hoci tvrdí chorobu. Ak senát ospravedlnenie nepovažuje za hodnoverné a prokurátor nepožiadal o pojednávanie v neprítomnosti, môže vec prejednať bez neho.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [31D/16/2022](https://obcan.justice.sk/content/public/item/a4a4c811-0473-4ab3-92fc-3d994389f827) — 19. 9. 2023, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-16-2022.md)
+  > „Nad rámec uvedeného je treba dodať, že nejde o ojedinelú situáciu v našom právnom poriadku, kedy je kompetencia zverená priamo ministrovi. … To však neznamená, že jednotlivé úkony sú vykonávané výlučne ministrom a všetky akty ministrom pripravované. Už z povahy funkcie ministra nemožno predpokladať, že jednotlivé úkony bude pripravovať a vykonávať výlučne sám.“
+  >
+  > „So zreteľom na uvedené skutočnosti predmetnú námietku disciplinárne obvinenej považoval disciplinárny senát za nedôvodnú a konal na ústnom pojednávaní so zástupcom navrhovateľky. Súčasná právna úprava § 29 DSP nebráni, aby za navrhovateľku na základe poverenia konal poverený zástupca ministerstva.“
 
 ### § 30 — Zápisnica o ústnom pojednávaní a zápisnica o porade
 
@@ -486,6 +521,13 @@ Rozlíšenie medzi zastavením (§ 26) a oslobodením je podstatné: zastavenie 
 
 Príklad: Senát zistí, že sudca skutočne nevyhotovil rozsudok v zákonnej lehote, ale omeškanie bolo spôsobené výpadkom informačného systému súdu, za ktorý nezodpovedal. Senát ho oslobodí podľa písmena b), pretože správanie nie je zavineným disciplinárnym previnením.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [31D/6/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 4. 4. 2023, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-6-2022.md)
+  > „Disciplinárny senát poukazuje na § 118 zákona o sudcoch, ktorý priamo upravuje zánik disciplinárnej zodpovednosti sudcu. Toto ustanovenie ustanovuje lehoty, s ktorými je spojený zánik disciplinárnej zodpovednosti sudcu. Odsek 2 tohto ustanovenia pripúšťa zánik disciplinárnej zodpovednosti sudcu aj po podaní disciplinárneho návrhu, ak by medzi jednotlivými úkonmi vykonávanými disciplinárnym senátom vo vzťahu k disciplinárnemu obvineniu uplynula premlčacia lehota. Dôsledkom takéhoto uplynutia je potom oslobodenie disciplinárne obvineného spod návrhu“
+  >
+  > „Nedokázaním, že sa stal skutok, pre ktorý je disciplinárne obvinený disciplinárne stíhaný, bol naplnený dôvod oslobodenia disciplinárne obvineného podľa § 34 ods. 2 písm. a) DSP. Disciplinárny senát preto neskúmal, či skutok, ktorý sa dával disciplinárne obvinenému za vinu je disciplinárnym previnením.“
+
 ### § 35
 
 **Znenie predpisu:**
@@ -573,6 +615,11 @@ Odsek 2 upravuje opačnú situáciu: disciplinárne obvinený, ktorý bol **prá
 Správcom pohľadávky štátu z titulu náhrady trov podľa odseku 2 je najvyšší správny súd (§ 45 ods. 2). Navrhovateľ, ktorý neuspel, trovy disciplinárne obvinenému nenahrádza – nárok smeruje vždy voči štátu.
 
 Príklad: Sudca je oslobodený, pretože sa nepreukázalo, že skutok spáchal. Senát mu v rozhodnutí prizná náhradu trov advokáta, ktoré bol nútený vynaložiť; plní ministerstvo spravodlivosti.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [33D/5/2024](https://obcan.justice.sk/content/public/item/7683d294-5322-4969-a5a4-091565eb144d) — 21. 11. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-33D-5-2024.md)
+  > „Podľa § 4 DSP sa na disciplinárne konanie podľa uvedeného zákona primerane použijú - okrem iných - aj ustanovenia Trestného poriadku o trovách trestného konania, ak DSP neustanovuje inak a ak to povaha veci nevylučuje. Takéto okolnosti vylučujúce aplikáciu ustanovení Trestného poriadku o trovách konania pritom v posudzovanej veci nenastali.“
 
 ### § 39 — Výkon rozhodnutia
 

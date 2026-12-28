@@ -58,6 +58,13 @@ Odsek 2 obmedzuje opakované podávanie návrhov sudcom: ak bol jeho návrh na z
 
 Príklad: Sudcovi bol pozastavený výkon funkcie pre trestné stíhanie. Po zastavení trestného stíhania navrhovateľ sám navrhne zrušenie pozastavenia; senát ho bezodkladne zruší, hoci disciplinárne konanie pre iný aspekt veci ešte prebieha.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [31D/4/2023](https://obcan.justice.sk/content/public/item/e38581c1-8367-4fdd-9725-e7d59546a067) — 13. 4. 2023, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-4-2023.md)
+  > „V konaní vedenom na Najvyššom správnom súde pod sp. zn. 33D/18/2022 však neprišlo od právoplatnosti rozhodnutia o dočasnom pozastavení výkonu funkcie sudcu k žiadnym zmenám. Rovnako ani disciplinárne obvinený v návrhu nešpecifikoval, na základe akých skutočností a zmenených okolností by mal Najvyšší správny súd revidovať názor vyjadrený v rozhodnutí o dočasnom pozastavení funkcie sudcu a toto rozhodnutie v zmysle § 43 ods. 1 DSP zrušiť.“
+- *NSS SR* [31D/9/2023](https://obcan.justice.sk/content/public/item/ec6ed615-f7fa-4b6a-b46a-f1df7b088e7c) — 14. 7. 2023, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-9-2023.md)
+  > „K návrhu disciplinárne obvineného na zrušenie uznesenia sp. zn. 31D/7/2021 zo 4. mája 2022, ktorým bol zamietnutý návrh disciplinárne obvineného na zrušenie rozhodnutí o dočasnom pozastavení výkonu jeho funkcie sudcu, disciplinárny senát uvádza, že v zmysle § 43 ods. 1 DSP má disciplinárny senát právomoc zrušiť len tie rozhodnutia, ktorými sa rozhodlo o dočasnom pozastavení výkonu funkcie sudcu. Predmetné ustanovenie a ani iné ustanovenia právneho poriadku nedávajú právomoc disciplinárnemu senátu zrušiť uznesenie, ktorým nebolo vyhovené jeho návrhu na zrušenie rozhodnutí o dočasnom pozastavení výkonu funkcie sudcu.“
+
 ### § 44
 
 **Znenie predpisu:**

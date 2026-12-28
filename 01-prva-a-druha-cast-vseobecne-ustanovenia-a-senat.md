@@ -50,6 +50,11 @@ Najvyšší správny súd rozhoduje **v disciplinárnych senátoch**, ktorých z
 
 Ustanovenie spája dve funkcie: **rozhodovanie o disciplinárnej zodpovednosti** (výrok o vine alebo oslobodení) a **ukladanie disciplinárnych opatrení**. Výkon uloženého disciplinárneho opatrenia však už nepatrí súdu, ale orgánom uvedeným v § 39 (osobný úrad, generálna prokuratúra, komory). Rozhodovanie o dočasnom pozastavení výkonu funkcie sudcu zveruje zákon tomu istému súdu podľa štvrtej časti.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [33D/11/2021](https://obcan.justice.sk/content/public/item/3c224ee7-efa4-40da-9a4e-4bfe24dc4348) — 28. 6. 2023, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-33D-11-2021.md)
+  > „Najvyšší správny súd Slovenskej republiky (ďalej aj ako „najvyšší správny súd“) bol zriadený s účinnosťou od 1. januára 2021 ústavným zákonom č. 422/2020 Z. z., ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov so začiatkom výkonu svojej činnosti od 1. augusta 2021. Do jeho právomoci bolo, okrem iného, zverené aj rozhodovanie o disciplinárnej zodpovednosti sudcov, prokurátorov, notárov a súdnych exekútorov“
+
 ### § 4
 
 **Znenie predpisu:**
