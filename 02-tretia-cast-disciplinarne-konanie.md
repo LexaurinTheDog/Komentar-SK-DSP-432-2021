@@ -463,6 +463,11 @@ Ustanovenie stanovuje **poriadkové lehoty na rozhodnutie** o disciplinárnom pr
 
 Lehota sa počíta od **podania** návrhu, teda v zásade od jeho doručenia súdu (§ 13 ods. 2). Pri prerušení konania podľa § 27 lehota fakticky neplynie, pretože senát o veci nemôže rozhodnúť. Za „zvlášť zložitý prípad“ možno považovať napríklad vec s rozsiahlym dokazovaním, viacerými skutkami alebo spoločným konaním na návrhy viacerých navrhovateľov (§ 13 ods. 3).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [31D/6/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 4. 4. 2023, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-6-2022.md)
+  > „DSP ustanovil lehotu na rozhodnutie disciplinárneho senátu v § 31. Prekročenie tejto lehoty rovnako ako tomu bolo v § 129 ods. 1 zákona o sudcoch v znení účinnom do 31. novembra 2021 právny poriadok nespája so zánikom disciplinárnej zodpovednosti sudcu a ani nemožnosťou prejednať vec po prekročení tejto lehoty. Zákonodarca v § 31 DSP pri stanovení lehoty uviedol povinnosť disciplinárneho senátu rozhodnúť spravidla do troch mesiacov, prípadne šiestich mesiacov. Teda lehoty upravené v tomto ustanovení neuzákonil ako prekluzívne, ale ako zvyčajné a obvyklé.“
+
 ### § 32
 
 **Znenie predpisu:**

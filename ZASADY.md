@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [432/2021 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2021/432/)
 
-Vyťažených bolo 11 judikatúrnych téz z 11 miestnych rozhodnutí.
+Vyťažených bolo 13 judikatúrnych téz z 12 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -51,6 +51,11 @@ Vyťažených bolo 11 judikatúrnych téz z 11 miestnych rozhodnutí.
   >
   > „So zreteľom na uvedené skutočnosti predmetnú námietku disciplinárne obvinenej považoval disciplinárny senát za nedôvodnú a konal na ústnom pojednávaní so zástupcom navrhovateľky. Súčasná právna úprava § 29 DSP nebráni, aby za navrhovateľku na základe poverenia konal poverený zástupca ministerstva.“
 
+### [§ 31](02-tretia-cast-disciplinarne-konanie.md)
+
+- *NSS SR* [31D/6/2022](judikatura/NSS-SR-31D-6-2022.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 4. 4. 2023, rozhodnutie, citovaná pasáž
+  > „DSP ustanovil lehotu na rozhodnutie disciplinárneho senátu v § 31. Prekročenie tejto lehoty rovnako ako tomu bolo v § 129 ods. 1 zákona o sudcoch v znení účinnom do 31. novembra 2021 právny poriadok nespája so zánikom disciplinárnej zodpovednosti sudcu a ani nemožnosťou prejednať vec po prekročení tejto lehoty. Zákonodarca v § 31 DSP pri stanovení lehoty uviedol povinnosť disciplinárneho senátu rozhodnúť spravidla do troch mesiacov, prípadne šiestich mesiacov. Teda lehoty upravené v tomto ustanovení neuzákonil ako prekluzívne, ale ako zvyčajné a obvyklé.“
+
 ### [§ 34](02-tretia-cast-disciplinarne-konanie.md)
 
 - *NSS SR* [31D/6/2022](judikatura/NSS-SR-31D-6-2022.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 4. 4. 2023, rozhodnutie, citovaná pasáž
@@ -69,3 +74,8 @@ Vyťažených bolo 11 judikatúrnych téz z 11 miestnych rozhodnutí.
   > „V konaní vedenom na Najvyššom správnom súde pod sp. zn. 33D/18/2022 však neprišlo od právoplatnosti rozhodnutia o dočasnom pozastavení výkonu funkcie sudcu k žiadnym zmenám. Rovnako ani disciplinárne obvinený v návrhu nešpecifikoval, na základe akých skutočností a zmenených okolností by mal Najvyšší správny súd revidovať názor vyjadrený v rozhodnutí o dočasnom pozastavení funkcie sudcu a toto rozhodnutie v zmysle § 43 ods. 1 DSP zrušiť.“
 - *NSS SR* [31D/9/2023](judikatura/NSS-SR-31D-9-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/ec6ed615-f7fa-4b6a-b46a-f1df7b088e7c)) — 14. 7. 2023, rozhodnutie, citovaná pasáž
   > „K návrhu disciplinárne obvineného na zrušenie uznesenia sp. zn. 31D/7/2021 zo 4. mája 2022, ktorým bol zamietnutý návrh disciplinárne obvineného na zrušenie rozhodnutí o dočasnom pozastavení výkonu jeho funkcie sudcu, disciplinárny senát uvádza, že v zmysle § 43 ods. 1 DSP má disciplinárny senát právomoc zrušiť len tie rozhodnutia, ktorými sa rozhodlo o dočasnom pozastavení výkonu funkcie sudcu. Predmetné ustanovenie a ani iné ustanovenia právneho poriadku nedávajú právomoc disciplinárnemu senátu zrušiť uznesenie, ktorým nebolo vyhovené jeho návrhu na zrušenie rozhodnutí o dočasnom pozastavení výkonu funkcie sudcu.“
+
+### [§ 45 — Spoločné ustanovenia](03-stvrta-a-piata-cast-pozastavenie-a-prechodne.md)
+
+- *NSS SR* [33D/1/2022](judikatura/NSS-SR-33D-1-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/928951cb-3847-47f7-af07-d5d99b2a94df)) — 27. 6. 2022, rozhodnutie, citovaná pasáž
+  > „Z uvedeného je teda zrejmé, že samotný zákon č. 305/2013 Z.z. (vo svetle ktorého je potrebné vykladať aj ustanovenie § 45 zákona č. 432/2021 Z.z.) upravuje výnimky zo striktnej povinnosti orgánov verejnej moci uplatňovať výkon verejnej moci elektronicky. Ďalšia výnimka, ktorú je potrebné vztiahnuť aj k predmetnému disciplinárnemu konaniu je obsiahnutá v § 17 ods. 4 zákona č. 305/2013 Z.z., podľa ktorého, ak z technických dôvodov nie je orgán verejnej moci objektívne schopný vykonať právny úkon pri výkone verejnej moci elektronicky a tieto technické dôvody trvajú po takú dobu, že by na strane orgánu verejnej moci mohlo dôjsť k porušeniu povinnosti konať v lehotách podľa zákona, je oprávnený vykonať tento úkon aj inak ako elektronicky, ak mu to zákon nezakazuje.“

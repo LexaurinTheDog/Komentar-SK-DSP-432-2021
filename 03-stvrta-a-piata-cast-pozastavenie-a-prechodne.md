@@ -99,6 +99,11 @@ Odsek 3 obsahuje **pravidlo započítania** pre prísediacich z radov prokuráto
 
 Príklad: Prokurátor, ktorý šesť rokov pôsobil ako sudca a následne päť rokov ako prokurátor, spĺňa podmienku desaťročného výkonu funkcie podľa § 10 ods. 1 písm. d).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [33D/1/2022](https://obcan.justice.sk/content/public/item/928951cb-3847-47f7-af07-d5d99b2a94df) — 27. 6. 2022, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-33D-1-2022.md)
+  > „Z uvedeného je teda zrejmé, že samotný zákon č. 305/2013 Z.z. (vo svetle ktorého je potrebné vykladať aj ustanovenie § 45 zákona č. 432/2021 Z.z.) upravuje výnimky zo striktnej povinnosti orgánov verejnej moci uplatňovať výkon verejnej moci elektronicky. Ďalšia výnimka, ktorú je potrebné vztiahnuť aj k predmetnému disciplinárnemu konaniu je obsiahnutá v § 17 ods. 4 zákona č. 305/2013 Z.z., podľa ktorého, ak z technických dôvodov nie je orgán verejnej moci objektívne schopný vykonať právny úkon pri výkone verejnej moci elektronicky a tieto technické dôvody trvajú po takú dobu, že by na strane orgánu verejnej moci mohlo dôjsť k porušeniu povinnosti konať v lehotách podľa zákona, je oprávnený vykonať tento úkon aj inak ako elektronicky, ak mu to zákon nezakazuje.“
+
 #### Prechodné ustanovenia
 
 ### § 46
