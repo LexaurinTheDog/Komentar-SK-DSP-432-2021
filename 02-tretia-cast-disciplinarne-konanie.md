@@ -626,6 +626,30 @@ Príklad: Sudca je oslobodený, pretože sa nepreukázalo, že skutok spáchal. 
 - *NSS SR* [33D/5/2024](https://obcan.justice.sk/content/public/item/7683d294-5322-4969-a5a4-091565eb144d) — 21. 11. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-33D-5-2024.md)
   > „Podľa § 4 DSP sa na disciplinárne konanie podľa uvedeného zákona primerane použijú - okrem iných - aj ustanovenia Trestného poriadku o trovách trestného konania, ak DSP neustanovuje inak a ak to povaha veci nevylučuje. Takéto okolnosti vylučujúce aplikáciu ustanovení Trestného poriadku o trovách konania pritom v posudzovanej veci nenastali.“
 
+**Po oslobodení (§ 38 ods. 1).** Senát oslobodil sudkyňu, keďže sa nepreukázalo zavinené porušenie jej povinnosti. V samostatnom uznesení jej priznal voči štátu 749,76 € za právne zastúpenie. Pri určení odmeny odmietol vychádzať zo sadzieb trestu odňatia slobody podľa § 12 vyhlášky č. 655/2004 Z. z. Taký trest sudkyni v disciplinárnom konaní nehrozil. Keďže hodnotu veci nebolo možné vyjadriť v peniazoch, senát použil sadzbu jednej trinástiny výpočtového základu podľa § 11 ods. 1 písm. a) vyhlášky.
+
+Za nahliadnutie do spisu 20. júna 2022 senát odmenu nepriznal. V bode 6 vychádzal z výpočtu úkonov v čase nahliadnutia.
+
+*NSS SR, rozhodnutie z 6. februára 2024, [31D/15/2023](https://obcan.justice.sk/content/public/item/96e8d0ee-81d2-42c5-afca-83b89f707827), ECLI:SK:NSSSR:2024:9623200478.1, výrok a body 30 a 31.*
+
+*NSS SR, uznesenie z 8. apríla 2024, [31D/15/2023](https://obcan.justice.sk/content/public/item/7480e992-ebbf-4935-97ca-cdddaf90dcb5), ECLI:SK:NSSSR:2024:9623200478.2, výrok a body 1 až 7.*
+
+**Poznámka k časovej pôsobnosti.** Záver z bodu 6 nemožno bez ďalšieho preniesť na neskoršie úkony. V § 13a ods. 1 písm. e) vyhlášky č. 655/2004 Z. z. v znení účinnom od 1. januára 2024 sa už výslovne uvádza aj nahliadnutie do súdneho spisu na súde.
+
+**Po právoplatnom uznaní viny (§ 38 ods. 2).** V prípade súdnej exekútorky vznikla povinnosť nahradiť trovy štátu. Predseda senátu vychádzal z právoplatného rozhodnutia o vine z 23. apríla 2024. Pri rozhodovaní o trovách použil cez § 4 DSP ustanovenie § 559 Trestného poriadku. Výšku náhrady určoval priamo paušál podľa § 1 vyhlášky č. 434/2021 Z. z. Exekútorke uložil zaplatiť štátu 120 €.
+
+*NSS SR, rozhodnutie z 23. apríla 2024, [31D/17/2023](https://obcan.justice.sk/content/public/item/9f7232cf-b105-4c04-8f3c-f7eebdfc2ada), ECLI:SK:NSSSR:2024:9623200493.1, výrok.*
+
+*NSS SR, uznesenie z 23. mája 2024, [31D/17/2023](https://obcan.justice.sk/content/public/item/ecb7a60b-ec06-4f32-b30d-a3f1c2f1fd34), ECLI:SK:NSSSR:2024:9623200493.2, výrok a odôvodnenie.*
+
+**Rozdielne poučenia pri rovnakej sume trov.** Aj v konaní 31D/10/2023 súd po právoplatnom uznaní viny uložil náhradu 120 €. V poučení zo 6. februára 2024 uviedol, že proti uzneseniu možno podať sťažnosť s odkladným účinkom do troch pracovných dní od oznámenia. V poučení z 23. mája 2024 vo veci 31D/17/2023 naopak uviedol, že opravný prostriedok nie je prípustný. Ani jedno uznesenie v odôvodnení nerozoberá prípustnosť sťažnosti. Zo samotných poučení preto nemožno vyvodiť jednotné pravidlo.
+
+*NSS SR, uznesenie z 6. februára 2024, [31D/10/2023](https://obcan.justice.sk/content/public/item/de71c4d0-a4b7-4e1a-9414-7cef57b38a06), ECLI:SK:NSSSR:2024:9623200440.2, výrok, odôvodnenie a poučenie.*
+
+**Neskoršie rozhodnutie o opatrení.** Vo výroku A rozhodnutia 33D/13/2024 súd zrušil okrem iného výroky o disciplinárnych opatreniach v oboch veciach a rozhodnutia, ktoré tým stratili podklad. Uznesenia o trovách zo 6. februára a 23. mája 2024 výslovne neoznačil. Z výroku preto nemožno bez ďalšieho usúdiť, ako sa zmena opatrenia dotkla týchto náhrad.
+
+*NSS SR, rozhodnutie z 27. mája 2025, [33D/13/2024](https://obcan.justice.sk/content/public/item/61995be2-a865-4eb1-b20f-9bb8acb1d848), ECLI:SK:NSSSR:2025:9624200134.2, výrok A a poučenie.*
+
 ### § 39 — Výkon rozhodnutia
 
 **Znenie predpisu:**
